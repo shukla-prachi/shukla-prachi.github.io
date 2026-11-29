@@ -44,7 +44,7 @@
       position: fixed; top: 0; left: 0; right: 0; z-index: 100;
       display: flex; justify-content: space-between; align-items: center;
       padding: 1.1rem 3rem;
-      background: rgba(246, 244, 239, 0.96);
+      background: rgba(255, 255, 255, 0.96);
       backdrop-filter: blur(6px);
       border-bottom: 1px solid var(--faint);
     }
@@ -272,6 +272,50 @@
       nav { padding: 1rem 1rem; }
       .nav-links a { padding: 0.4rem 0.6rem; font-size: 0.75rem; }
     }
+    /* Blue and white theme */
+
+.hero-text h1,
+.nav-name,
+h2,
+.paper-title,
+.paper-title a,
+.course-name {
+  color: var(--accent);
+}
+
+.hero-bio,
+.abstract-body {
+  color: var(--ink);
+}
+
+.btn {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.btn.filled,
+.btn:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--white);
+}
+
+.btn.filled:hover {
+  background: #103664;
+  border-color: #103664;
+}
+
+.paper {
+  border-left-color: #CBD9EB;
+}
+
+.paper:hover {
+  border-left-color: var(--accent);
+}
+
+.contact-row a {
+  color: var(--accent);
+}
   </style>
 </head>
 <body>
